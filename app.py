@@ -1,9 +1,5 @@
-                if notebook.get("summary"):
-                    with st.expander("Notebook summary", expanded=True):
-                        st.markdown(notebook["summary"])
-                for message in st.session_state.chat_history:
-                    with st.chat_message(message["role"]):
-                        st.markdown(message["content"])
+               
+                                    st.markdown(message["content"])
                 question = st.chat_input("Ask anything about this notebook…", disabled=not notebook["sources"])
                 if question:
                     st.session_state.chat_history.append({"role": "user", "content": question})
